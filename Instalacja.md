@@ -5,13 +5,13 @@ Kroki wymagane do uruchomienia projektu PUTAR:
 2. Dokonać instalacji projektu PUTSLAM poprzez polecenie:
 sudo make install
 
-3. Następnie należy skopiować wszystkie biblioteki libs z katalogu:
+3. Następnie należy skopiować wszystkie biblioteki libs korzystając z uprawnień administratora z katalogu:
 PUTSLAM/3rdParty/OpenNI2/Lib
 
 do folderu:
 /usr/local/lib
 
-4. Następnym krokiem jest skopiowanie wszystkich plików z katalogu:
+4. Następnym krokiem jest skopiowanie wszystkich plików korzystając z uprawnień administratora z katalogu:
 PUTSLAM/3rdParty/OpenNI2/Include
 
 do folderu:
